@@ -62,3 +62,4 @@ erorr state
    ```bash
    git clone   [https://github.com/sachesingh3-a11y/Shop-Catalog]
    cd nama-repo
+2. Link snack expo [https://snack.expo.dev/@sache/supportive-red-churros]
